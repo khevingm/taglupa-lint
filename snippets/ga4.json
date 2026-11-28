@@ -1,0 +1,423 @@
+{
+  "GA4 view_item_list": {
+    "prefix": [
+      "ga4-view_item_list",
+      "dl-view_item_list"
+    ],
+    "description": "dataLayer.push: GA4 view_item_list (TagLupa)",
+    "body": [
+      "dataLayer.push({ ecommerce: null });",
+      "dataLayer.push({",
+      "  event: 'view_item_list',",
+      "  ecommerce: {",
+      "    item_list_id: ${1:'related_products'},",
+      "    item_list_name: ${2:'Related products'},",
+      "    items: [",
+      "      {",
+      "        item_id: ${3:'SKU_123'},",
+      "        item_name: ${4:'Product name'},",
+      "        price: ${5:10.00},",
+      "        quantity: ${6:1}",
+      "      }",
+      "    ]",
+      "  }",
+      "});",
+      "$0"
+    ]
+  },
+  "GA4 select_item": {
+    "prefix": [
+      "ga4-select_item",
+      "dl-select_item"
+    ],
+    "description": "dataLayer.push: GA4 select_item (TagLupa)",
+    "body": [
+      "dataLayer.push({ ecommerce: null });",
+      "dataLayer.push({",
+      "  event: 'select_item',",
+      "  ecommerce: {",
+      "    item_list_id: ${1:'related_products'},",
+      "    item_list_name: ${2:'Related products'},",
+      "    items: [",
+      "      {",
+      "        item_id: ${3:'SKU_123'},",
+      "        item_name: ${4:'Product name'},",
+      "        price: ${5:10.00},",
+      "        quantity: ${6:1}",
+      "      }",
+      "    ]",
+      "  }",
+      "});",
+      "$0"
+    ]
+  },
+  "GA4 view_item": {
+    "prefix": [
+      "ga4-view_item",
+      "dl-view_item"
+    ],
+    "description": "dataLayer.push: GA4 view_item (TagLupa)",
+    "body": [
+      "dataLayer.push({ ecommerce: null });",
+      "dataLayer.push({",
+      "  event: 'view_item',",
+      "  ecommerce: {",
+      "    currency: ${1:'USD'},",
+      "    value: ${2:10.00},",
+      "    items: [",
+      "      {",
+      "        item_id: ${3:'SKU_123'},",
+      "        item_name: ${4:'Product name'},",
+      "        price: ${5:10.00},",
+      "        quantity: ${6:1}",
+      "      }",
+      "    ]",
+      "  }",
+      "});",
+      "$0"
+    ]
+  },
+  "GA4 add_to_cart": {
+    "prefix": [
+      "ga4-add_to_cart",
+      "dl-add_to_cart"
+    ],
+    "description": "dataLayer.push: GA4 add_to_cart (TagLupa)",
+    "body": [
+      "dataLayer.push({ ecommerce: null });",
+      "dataLayer.push({",
+      "  event: 'add_to_cart',",
+      "  ecommerce: {",
+      "    currency: ${1:'USD'},",
+      "    value: ${2:10.00},",
+      "    items: [",
+      "      {",
+      "        item_id: ${3:'SKU_123'},",
+      "        item_name: ${4:'Product name'},",
+      "        price: ${5:10.00},",
+      "        quantity: ${6:1}",
+      "      }",
+      "    ]",
+      "  }",
+      "});",
+      "$0"
+    ]
+  },
+  "GA4 remove_from_cart": {
+    "prefix": [
+      "ga4-remove_from_cart",
+      "dl-remove_from_cart"
+    ],
+    "description": "dataLayer.push: GA4 remove_from_cart (TagLupa)",
+    "body": [
+      "dataLayer.push({ ecommerce: null });",
+      "dataLayer.push({",
+      "  event: 'remove_from_cart',",
+      "  ecommerce: {",
+      "    currency: ${1:'USD'},",
+      "    value: ${2:10.00},",
+      "    items: [",
+      "      {",
+      "        item_id: ${3:'SKU_123'},",
+      "        item_name: ${4:'Product name'},",
+      "        price: ${5:10.00},",
+      "        quantity: ${6:1}",
+      "      }",
+      "    ]",
+      "  }",
+      "});",
+      "$0"
+    ]
+  },
+  "GA4 view_cart": {
+    "prefix": [
+      "ga4-view_cart",
+      "dl-view_cart"
+    ],
+    "description": "dataLayer.push: GA4 view_cart (TagLupa)",
+    "body": [
+      "dataLayer.push({ ecommerce: null });",
+      "dataLayer.push({",
+      "  event: 'view_cart',",
+      "  ecommerce: {",
+      "    currency: ${1:'USD'},",
+      "    value: ${2:10.00},",
+      "    items: [",
+      "      {",
+      "        item_id: ${3:'SKU_123'},",
+      "        item_name: ${4:'Product name'},",
+      "        price: ${5:10.00},",
+      "        quantity: ${6:1}",
+      "      }",
+      "    ]",
+      "  }",
+      "});",
+      "$0"
+    ]
+  },
+  "GA4 add_to_wishlist": {
+    "prefix": [
+      "ga4-add_to_wishlist",
+      "dl-add_to_wishlist"
+    ],
+    "description": "dataLayer.push: GA4 add_to_wishlist (TagLupa)",
+    "body": [
+      "dataLayer.push({ ecommerce: null });",
+      "dataLayer.push({",
+      "  event: 'add_to_wishlist',",
+      "  ecommerce: {",
+      "    currency: ${1:'USD'},",
+      "    value: ${2:10.00},",
+      "    items: [",
+      "      {",
+      "        item_id: ${3:'SKU_123'},",
+      "        item_name: ${4:'Product name'},",
+      "        price: ${5:10.00},",
+      "        quantity: ${6:1}",
+      "      }",
+      "    ]",
+      "  }",
+      "});",
+      "$0"
+    ]
+  },
+  "GA4 begin_checkout": {
+    "prefix": [
+      "ga4-begin_checkout",
+      "dl-begin_checkout"
+    ],
+    "description": "dataLayer.push: GA4 begin_checkout (TagLupa)",
+    "body": [
+      "dataLayer.push({ ecommerce: null });",
+      "dataLayer.push({",
+      "  event: 'begin_checkout',",
+      "  ecommerce: {",
+      "    currency: ${1:'USD'},",
+      "    value: ${2:10.00},",
+      "    coupon: ${3:''},",
+      "    items: [",
+      "      {",
+      "        item_id: ${4:'SKU_123'},",
+      "        item_name: ${5:'Product name'},",
+      "        price: ${6:10.00},",
+      "        quantity: ${7:1}",
+      "      }",
+      "    ]",
+      "  }",
+      "});",
+      "$0"
+    ]
+  },
+  "GA4 add_shipping_info": {
+    "prefix": [
+      "ga4-add_shipping_info",
+      "dl-add_shipping_info"
+    ],
+    "description": "dataLayer.push: GA4 add_shipping_info (TagLupa)",
+    "body": [
+      "dataLayer.push({ ecommerce: null });",
+      "dataLayer.push({",
+      "  event: 'add_shipping_info',",
+      "  ecommerce: {",
+      "    currency: ${1:'USD'},",
+      "    value: ${2:10.00},",
+      "    shipping_tier: ${3:'Ground'},",
+      "    items: [",
+      "      {",
+      "        item_id: ${4:'SKU_123'},",
+      "        item_name: ${5:'Product name'},",
+      "        price: ${6:10.00},",
+      "        quantity: ${7:1}",
+      "      }",
+      "    ]",
+      "  }",
+      "});",
+      "$0"
+    ]
+  },
+  "GA4 add_payment_info": {
+    "prefix": [
+      "ga4-add_payment_info",
+      "dl-add_payment_info"
+    ],
+    "description": "dataLayer.push: GA4 add_payment_info (TagLupa)",
+    "body": [
+      "dataLayer.push({ ecommerce: null });",
+      "dataLayer.push({",
+      "  event: 'add_payment_info',",
+      "  ecommerce: {",
+      "    currency: ${1:'USD'},",
+      "    value: ${2:10.00},",
+      "    payment_type: ${3:'Credit Card'},",
+      "    items: [",
+      "      {",
+      "        item_id: ${4:'SKU_123'},",
+      "        item_name: ${5:'Product name'},",
+      "        price: ${6:10.00},",
+      "        quantity: ${7:1}",
+      "      }",
+      "    ]",
+      "  }",
+      "});",
+      "$0"
+    ]
+  },
+  "GA4 purchase": {
+    "prefix": [
+      "ga4-purchase",
+      "dl-purchase"
+    ],
+    "description": "dataLayer.push: GA4 purchase (TagLupa)",
+    "body": [
+      "dataLayer.push({ ecommerce: null });",
+      "dataLayer.push({",
+      "  event: 'purchase',",
+      "  ecommerce: {",
+      "    transaction_id: ${1:orderId},",
+      "    currency: ${2:'USD'},",
+      "    value: ${3:10.00},",
+      "    tax: ${4:0},",
+      "    shipping: ${5:0},",
+      "    coupon: ${6:''},",
+      "    items: [",
+      "      {",
+      "        item_id: ${7:'SKU_123'},",
+      "        item_name: ${8:'Product name'},",
+      "        price: ${9:10.00},",
+      "        quantity: ${10:1}",
+      "      }",
+      "    ]",
+      "  }",
+      "});",
+      "$0"
+    ]
+  },
+  "GA4 refund": {
+    "prefix": [
+      "ga4-refund",
+      "dl-refund"
+    ],
+    "description": "dataLayer.push: GA4 refund (TagLupa)",
+    "body": [
+      "dataLayer.push({ ecommerce: null });",
+      "dataLayer.push({",
+      "  event: 'refund',",
+      "  ecommerce: {",
+      "    transaction_id: ${1:orderId},",
+      "    currency: ${2:'USD'},",
+      "    value: ${3:10.00},",
+      "    items: [",
+      "      {",
+      "        item_id: ${4:'SKU_123'},",
+      "        item_name: ${5:'Product name'},",
+      "        price: ${6:10.00},",
+      "        quantity: ${7:1}",
+      "      }",
+      "    ]",
+      "  }",
+      "});",
+      "$0"
+    ]
+  },
+  "GA4 view_promotion": {
+    "prefix": [
+      "ga4-view_promotion",
+      "dl-view_promotion"
+    ],
+    "description": "dataLayer.push: GA4 view_promotion (TagLupa)",
+    "body": [
+      "dataLayer.push({ ecommerce: null });",
+      "dataLayer.push({",
+      "  event: 'view_promotion',",
+      "  ecommerce: {",
+      "    promotion_id: ${1:'summer_sale'},",
+      "    promotion_name: ${2:'Summer sale'},",
+      "    creative_name: ${3:'banner'},",
+      "    items: [",
+      "      {",
+      "        item_id: ${4:'SKU_123'},",
+      "        item_name: ${5:'Product name'},",
+      "        price: ${6:10.00},",
+      "        quantity: ${7:1}",
+      "      }",
+      "    ]",
+      "  }",
+      "});",
+      "$0"
+    ]
+  },
+  "GA4 select_promotion": {
+    "prefix": [
+      "ga4-select_promotion",
+      "dl-select_promotion"
+    ],
+    "description": "dataLayer.push: GA4 select_promotion (TagLupa)",
+    "body": [
+      "dataLayer.push({ ecommerce: null });",
+      "dataLayer.push({",
+      "  event: 'select_promotion',",
+      "  ecommerce: {",
+      "    promotion_id: ${1:'summer_sale'},",
+      "    promotion_name: ${2:'Summer sale'},",
+      "    creative_name: ${3:'banner'},",
+      "    items: [",
+      "      {",
+      "        item_id: ${4:'SKU_123'},",
+      "        item_name: ${5:'Product name'},",
+      "        price: ${6:10.00},",
+      "        quantity: ${7:1}",
+      "      }",
+      "    ]",
+      "  }",
+      "});",
+      "$0"
+    ]
+  },
+  "GA4 custom event": {
+    "prefix": [
+      "ga4-event",
+      "dl-event"
+    ],
+    "description": "dataLayer.push: custom GA4 event (TagLupa)",
+    "body": [
+      "dataLayer.push({",
+      "  event: '${1:event_name}',",
+      "  ${2:param_name}: ${3:'value'}",
+      "});",
+      "$0"
+    ]
+  },
+  "GA4 clear ecommerce": {
+    "prefix": [
+      "ga4-clear",
+      "dl-clear"
+    ],
+    "description": "dataLayer.push({ ecommerce: null }) (TagLupa)",
+    "body": [
+      "dataLayer.push({ ecommerce: null });",
+      "$0"
+    ]
+  },
+  "gtag event": {
+    "prefix": [
+      "gtag-event"
+    ],
+    "description": "gtag('event', ...) (TagLupa)",
+    "body": [
+      "gtag('event', '${1:event_name}', {",
+      "  ${2:param_name}: ${3:'value'}",
+      "});",
+      "$0"
+    ]
+  },
+  "dataLayer init": {
+    "prefix": [
+      "dl-init"
+    ],
+    "description": "window.dataLayer = window.dataLayer || [] (TagLupa)",
+    "body": [
+      "window.dataLayer = window.dataLayer || [];",
+      "$0"
+    ]
+  }
+}

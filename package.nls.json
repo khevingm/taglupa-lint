@@ -1,0 +1,18 @@
+{
+  "description": "Validate dataLayer.push and gtag GA4 events as you code: ecommerce, value, currency, items and transaction_id. By the makers of TagLupa.",
+  "command.openTagLupa": "Test the dataLayer live in the browser (TagLupa)",
+  "config.dataLayerNames": "Names of the dataLayer arrays to check, e.g. `[\"dataLayer\", \"dataLayerShop\"]`. `window.<name>` is also detected.",
+  "config.requiredParams": "Required parameters per event (dot paths, relative to the pushed object). Example: `{ \"login\": [\"method\"], \"purchase\": [\"ecommerce.transaction_id\", \"user_id\"] }`.",
+  "config.defaultCurrency": "Currency inserted by the \"Add currency\" quick fix (ISO 4217 code, e.g. `USD`, `EUR`, `PEN`).",
+  "config.disabledRules": "Rules to turn off, e.g. `[\"ecommerce-not-cleared\", \"value-total-mismatch\"]`. You can also disable a single line with `// taglupa-lint-disable-next-line <rule>`.",
+  "command.openGraph": "Open tag map",
+  "command.groupInventory": "Group tags by…",
+  "command.refreshInventory": "Re-index the project",
+  "command.exportInventory": "Export tag inventory (CSV / JSON)",
+  "view.inventory": "Tag inventory",
+  "view.inventory.welcome": "No dataLayer.push or gtag events found in this workspace.\n[Re-index](command:taglupaLint.refreshInventory)",
+  "config.inventory.exclude": "Extra glob patterns excluded from the tag inventory, e.g. `[\"**/legacy/**\"]`. `node_modules`, `dist`, `build` and minified files are always excluded.",
+  "config.inventory.maxFiles": "Maximum number of files read to build the tag inventory.",
+  "config.statusBar": "Show the number of tags in the status bar (click to open the tag map).",
+  "config.codeLens": "Show a CodeLens above each tracking helper with the number of tags that use it."
+}

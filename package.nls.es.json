@@ -1,0 +1,18 @@
+{
+  "description": "Valida los eventos GA4 de dataLayer.push y gtag mientras programas: ecommerce, value, currency, items y transaction_id. De los creadores de TagLupa.",
+  "command.openTagLupa": "Probar el dataLayer en vivo en el navegador (TagLupa)",
+  "config.dataLayerNames": "Nombres de los arrays de dataLayer que se revisan, p. ej. `[\"dataLayer\", \"dataLayerShop\"]`. También se detecta `window.<nombre>`.",
+  "config.requiredParams": "Parámetros obligatorios por evento (rutas con punto, relativas al objeto enviado). Ejemplo: `{ \"login\": [\"method\"], \"purchase\": [\"ecommerce.transaction_id\", \"user_id\"] }`.",
+  "config.defaultCurrency": "Moneda que inserta el arreglo rápido «Añadir currency» (código ISO 4217, p. ej. `USD`, `EUR`, `PEN`).",
+  "config.disabledRules": "Reglas desactivadas, p. ej. `[\"ecommerce-not-cleared\", \"value-total-mismatch\"]`. También puedes desactivar una línea con `// taglupa-lint-disable-next-line <regla>`.",
+  "command.openGraph": "Abrir el mapa de tageos",
+  "command.groupInventory": "Agrupar los tageos por…",
+  "command.refreshInventory": "Volver a indexar el proyecto",
+  "command.exportInventory": "Exportar el inventario de tageos (CSV / JSON)",
+  "view.inventory": "Inventario de tageos",
+  "view.inventory.welcome": "No se encontraron dataLayer.push ni eventos de gtag en este espacio de trabajo.\n[Volver a indexar](command:taglupaLint.refreshInventory)",
+  "config.inventory.exclude": "Patrones glob adicionales que se excluyen del inventario, p. ej. `[\"**/legacy/**\"]`. `node_modules`, `dist`, `build` y los archivos minificados siempre se excluyen.",
+  "config.inventory.maxFiles": "Número máximo de archivos que se leen para construir el inventario.",
+  "config.statusBar": "Muestra el número de tageos en la barra de estado (clic para abrir el mapa).",
+  "config.codeLens": "Muestra un CodeLens encima de cada función emisora con el número de tageos que la usan."
+}

@@ -1,0 +1,15 @@
+# Solo van en el .vsix: dist/, snippets/, images/, package.json, package.nls*.json, README, CHANGELOG y LICENSE.
+**
+!dist/extension.cjs
+!dist/graph.js
+!dist/graph3d.js
+!dist/graph.css
+!images/activity.svg
+!snippets/ga4.json
+!images/icon.png
+!package.json
+!package.nls.json
+!package.nls.es.json
+!README.md
+!CHANGELOG.md
+!LICENSE.md

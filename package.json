@@ -1,0 +1,253 @@
+{
+  "name": "taglupa-lint",
+  "displayName": "TagLupa Lint — dataLayer & GA4 validator",
+  "description": "%description%",
+  "version": "1.0.0",
+  "publisher": "khevingm",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "icon": "images/icon.png",
+  "homepage": "https://taglupa.com",
+  "sponsor": {
+    "url": "https://ko-fi.com/khevinmarcelo"
+  },
+  "type": "module",
+  "engines": {
+    "vscode": "^1.85.0",
+    "node": ">=22.2"
+  },
+  "categories": [
+    "Linters",
+    "Snippets"
+  ],
+  "keywords": [
+    "dataLayer",
+    "GA4",
+    "Google Tag Manager",
+    "GTM",
+    "ecommerce",
+    "analytics",
+    "gtag",
+    "tracking"
+  ],
+  "main": "./dist/extension.cjs",
+  "activationEvents": [
+    "onLanguage:javascript",
+    "onLanguage:javascriptreact",
+    "onLanguage:typescript",
+    "onLanguage:typescriptreact",
+    "onLanguage:html",
+    "onLanguage:vue",
+    "onLanguage:svelte",
+    "onLanguage:astro",
+    "onLanguage:php",
+    "onLanguage:blade",
+    "onLanguage:liquid",
+    "onLanguage:handlebars",
+    "onLanguage:twig"
+  ],
+  "contributes": {
+    "configuration": {
+      "title": "TagLupa Lint",
+      "properties": {
+        "taglupaLint.dataLayerNames": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": [
+            "dataLayer"
+          ],
+          "markdownDescription": "%config.dataLayerNames%"
+        },
+        "taglupaLint.requiredParams": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "default": {},
+          "markdownDescription": "%config.requiredParams%"
+        },
+        "taglupaLint.defaultCurrency": {
+          "type": "string",
+          "default": "USD",
+          "pattern": "^[A-Z]{3}$",
+          "markdownDescription": "%config.defaultCurrency%"
+        },
+        "taglupaLint.disabledRules": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": [],
+          "markdownDescription": "%config.disabledRules%"
+        },
+        "taglupaLint.inventory.exclude": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": [],
+          "markdownDescription": "%config.inventory.exclude%"
+        },
+        "taglupaLint.inventory.maxFiles": {
+          "type": "number",
+          "default": 5000,
+          "minimum": 100,
+          "markdownDescription": "%config.inventory.maxFiles%"
+        },
+        "taglupaLint.statusBar": {
+          "type": "boolean",
+          "default": true,
+          "markdownDescription": "%config.statusBar%"
+        },
+        "taglupaLint.codeLens": {
+          "type": "boolean",
+          "default": true,
+          "markdownDescription": "%config.codeLens%"
+        }
+      }
+    },
+    "snippets": [
+      {
+        "language": "javascript",
+        "path": "./snippets/ga4.json"
+      },
+      {
+        "language": "javascriptreact",
+        "path": "./snippets/ga4.json"
+      },
+      {
+        "language": "typescript",
+        "path": "./snippets/ga4.json"
+      },
+      {
+        "language": "typescriptreact",
+        "path": "./snippets/ga4.json"
+      },
+      {
+        "language": "html",
+        "path": "./snippets/ga4.json"
+      },
+      {
+        "language": "php",
+        "path": "./snippets/ga4.json"
+      },
+      {
+        "language": "handlebars",
+        "path": "./snippets/ga4.json"
+      }
+    ],
+    "commands": [
+      {
+        "command": "taglupaLint.openGraph",
+        "title": "%command.openGraph%",
+        "category": "TagLupa",
+        "icon": "$(type-hierarchy)"
+      },
+      {
+        "command": "taglupaLint.groupInventory",
+        "title": "%command.groupInventory%",
+        "category": "TagLupa",
+        "icon": "$(list-tree)"
+      },
+      {
+        "command": "taglupaLint.refreshInventory",
+        "title": "%command.refreshInventory%",
+        "category": "TagLupa",
+        "icon": "$(refresh)"
+      },
+      {
+        "command": "taglupaLint.exportInventory",
+        "title": "%command.exportInventory%",
+        "category": "TagLupa",
+        "icon": "$(export)"
+      },
+      {
+        "command": "taglupaLint.openTagLupa",
+        "title": "%command.openTagLupa%",
+        "category": "TagLupa"
+      },
+      {
+        "command": "taglupaLint.openLocation",
+        "title": "Open location",
+        "category": "TagLupa"
+      }
+    ],
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "taglupa",
+          "title": "TagLupa",
+          "icon": "images/activity.svg"
+        }
+      ]
+    },
+    "views": {
+      "taglupa": [
+        {
+          "id": "taglupaLint.inventory",
+          "name": "%view.inventory%",
+          "icon": "images/activity.svg",
+          "contextualTitle": "TagLupa"
+        }
+      ]
+    },
+    "viewsWelcome": [
+      {
+        "view": "taglupaLint.inventory",
+        "contents": "%view.inventory.welcome%",
+        "when": "taglupaLint.inventoryReady"
+      }
+    ],
+    "menus": {
+      "view/title": [
+        {
+          "command": "taglupaLint.openGraph",
+          "when": "view == taglupaLint.inventory",
+          "group": "navigation@1"
+        },
+        {
+          "command": "taglupaLint.groupInventory",
+          "when": "view == taglupaLint.inventory",
+          "group": "navigation@2"
+        },
+        {
+          "command": "taglupaLint.exportInventory",
+          "when": "view == taglupaLint.inventory",
+          "group": "navigation@3"
+        },
+        {
+          "command": "taglupaLint.refreshInventory",
+          "when": "view == taglupaLint.inventory",
+          "group": "navigation@4"
+        }
+      ],
+      "commandPalette": [
+        {
+          "command": "taglupaLint.openLocation",
+          "when": "false"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test \"test/*.test.mjs\" && node scripts/build.mjs && node test/vscode/run.mjs",
+    "package": "node scripts/build.mjs && vsce package --no-dependencies --allow-missing-repository"
+  },
+  "dependencies": {
+    "@babel/parser": "8.1.3",
+    "3d-force-graph": "1.80.2",
+    "cytoscape": "3.34.5",
+    "three": "0.187.0",
+    "three-spritetext": "1.10.0"
+  },
+  "devDependencies": {
+    "@vscode/test-electron": "^3.1.0",
+    "@vscode/vsce": "4.1.1",
+    "esbuild": "0.24.2"
+  }
+}

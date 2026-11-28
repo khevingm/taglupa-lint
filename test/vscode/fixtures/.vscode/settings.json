@@ -1,0 +1,28 @@
+{
+    "workbench.colorCustomizations": {
+        "titleBar.activeBackground": "#182636",
+        "titleBar.inactiveBackground": "#182636",
+        "titleBar.activeForeground": "#F5F5F7",
+        "titleBar.inactiveForeground": "#F5F5F799",
+        "titleBar.border": "#4D83C0",
+        "window.activeBorder": "#4D83C0",
+        "window.inactiveBorder": "#4D83C066",
+        "tab.activeBorderTop": "#4D83C0",
+        "progressBar.background": "#4D83C0",
+        "activityBar.background": "#182636",
+        "activityBar.foreground": "#F5F5F7",
+        "activityBar.inactiveForeground": "#F5F5F799",
+        "activityBar.activeBorder": "#2D6DB5",
+        "activityBar.activeBackground": "#333F4D",
+        "activityBarBadge.background": "#2D6DB5",
+        "activityBarBadge.foreground": "#F5F5F7",
+        "activityBar.border": "#4D83C08C",
+        "statusBar.background": "#182636",
+        "statusBar.foreground": "#F5F5F7",
+        "statusBarItem.hoverBackground": "#333F4D",
+        "statusBarItem.remoteBackground": "#2D6DB5",
+        "statusBarItem.remoteForeground": "#F5F5F7",
+        "statusBar.border": "#4D83C0"
+    },
+    "window.title": "🟦 — ${dirty}${activeEditorShort}${separator}${rootName}${separator}${folderLocation}${separator}${profileName}${separator}${appName}"
+}
