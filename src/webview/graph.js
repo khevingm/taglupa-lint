@@ -37,6 +37,18 @@ function create(tag, className, text) {
 
 // ── Colores del tema de VS Code ───────────────────────────────
 
+// Lista completa de fuentes del tema (no solo la primera: si no está instalada, p. ej. «Segoe WPC»,
+// el lienzo caería en una fuente con serifa). Cytoscape solo acepta letras, números, «-», espacios y
+// comillas dobles en font-family: las fuentes con otros caracteres se descartan.
+function fontStack(family) {
+  const fonts = family
+    .split(',')
+    .map((font) => font.trim().replace(/'/g, '"'))
+    .filter((font) => /^[\w\- "]+$/.test(font));
+  if (!fonts.some((font) => /^(sans-serif|system-ui)$/.test(font))) fonts.push('sans-serif');
+  return fonts.join(', ');
+}
+
 function themeColors() {
   const style = getComputedStyle(document.body);
   const read = (name, fallback) => style.getPropertyValue(name).trim() || fallback;
@@ -52,7 +64,7 @@ function themeColors() {
     error: read('--vscode-errorForeground', '#f14c4c'),
     warning: read('--vscode-editorWarning-foreground', '#cca700'),
     focus: read('--vscode-focusBorder', '#007fd4'),
-    font: read('--vscode-font-family', 'sans-serif').split(',')[0].replace(/["']/g, '').trim() || 'sans-serif',
+    font: fontStack(read('--vscode-font-family', 'sans-serif')),
     dim: read('--vscode-disabledForeground', '#5a5a5a'),
   };
 }
