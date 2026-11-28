@@ -91,9 +91,8 @@ test/              node --test (*.test.mjs), fixtures/project.mjs (proyecto de e
 ## Pendiente
 
 - Publisher del Marketplace: `khevingm` (ID de la extensión: `khevingm.taglupa-lint`; no cambiarlo o se pierden las instalaciones). Se sube el `.vsix` desde marketplace.visualstudio.com/manage (no hay token de `vsce`). Publicar también en **Open VSX** (Cursor, Windsurf, VSCodium) con `ovsx`.
-- Repositorio en GitHub (privado) y campo `repository` en `package.json` (ahora se empaqueta con `--allow-missing-repository`).
 - Página de documentación de cada regla en `taglupa.com` (p. ej. `/lint/<regla>`) y apuntar ahí el enlace del código del aviso.
-- Capturas del mapa en `images/screenshots/` (hechas con un arnés que carga `dist/graph.js` en Edge headless). El README las enlaza con rutas relativas: para el Marketplace hace falta `repository` público o `vsce package --baseImagesUrl <url pública>`.
+- Capturas del mapa en `images/screenshots/` (datos de ejemplo cargando `dist/graph.js` en Edge headless). `vsce` reescribe sus rutas relativas a `github.com/khevingm/taglupa-lint/raw/HEAD/…` gracias a `repository` (repo público): no renombrarlas sin subirlas antes.
 - Validar con las reglas los tageos que pasan por helpers (el payload sustituido ya está en el índice).
 - Llamadas desde plantillas de Vue/Svelte/Angular (`@click="track('x')"`): ahora no se ven.
 - Plan de medición (`taglupa.plan.json`): eventos y parámetros esperados por evento, comparado con el inventario (planificados sin implementar, implementados sin planificar, tipos).
